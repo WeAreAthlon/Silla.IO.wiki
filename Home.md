@@ -1,5 +1,4 @@
-# Silla.IO by Athlon
-***
+ ![Silla.IO - PHP Application Development Framework by Athlon](http://silla.io/images/branding/github/silla-header.jpg)
 
 ## General information
 Lightweight PHP application development framework. The framework incorporates CMS application to enable building user defined content management systems.
