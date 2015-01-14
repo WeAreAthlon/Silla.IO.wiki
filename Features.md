@@ -1,4 +1,4 @@
-### Configuration per environment
+### Configuration per Environment
 > Support for unlimited number of configuration environment setups
 * `development`
 * `staging`
@@ -6,7 +6,7 @@
 * `production` 
 * `...`
 
-### Template rendering engines
+### Template Rendering Engines
 >  Decoupled application logic and visual presentation given complete freedom and flexibility in terms of UI design and layout, site map and structure
 Template engine rendering adapters support for:
 * `Smarty 3` - used by the CMS application (`default`)
@@ -20,7 +20,7 @@ Template engine rendering adapters support for:
 * `action`-`controller`-`id`
 * `...` - any valid URL character
 
-### ORM interface for data persistence
+### ORM interface for Data Persistence
 > Database engines adapter support for:
 * `MySQL` via `mysql` native php extension for back compatibility
 * `MySQL` via `mysql_pdo` native php extension (`default`)
