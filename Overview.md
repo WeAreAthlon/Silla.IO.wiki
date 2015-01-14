@@ -1,8 +1,8 @@
-# **Silla.IO by Athlon**
+# Silla.IO by Athlon
 ***
 
 ## General information
-MVC-L lightweight PHP framework for managing bespoke projects. The framework incorporates CMS application to enable building user defined content management systems. 
+Lightweight PHP application development framework. The framework incorporates CMS application to enable building user defined content management systems.
 
 * Used to run projects for global brands
 * 3 years in active development by a professional team
@@ -31,12 +31,10 @@ Our technical approach is based on a few key concepts and best practices:
 i18n and IANA concepts
 > http://en.wikipedia.org/wiki/Internationalization_and_localization
 
-## Code patterns
-* **Singleton**: `Core\Configuration, Core\Registry, Core\Router, Core\Session`
-* **Bridge**: `Core\Modules\DB`
-* **Facade**: `Core\Cache`
-* **Adapter**: `Core\Modules\DB\Adapters, Core\Modules\Session\Adapters, Core\Modules\Cache\Adapters`
-* **Decorator**: `Core\Modules\DB\Decorators`
+## Framework modes
+* **APP**: Used for website and mobile browser applications
+* **API**: Used to expose data to mobile applications or any kind of user client (e.g. desktop apps etc.)
+* **CMS**: Used for Back-office systems and content management
 
 ## Core features
 * **Configuration per environment**:
@@ -67,8 +65,3 @@ Support for unlimited number of setups (e.g. dev, staging, acceptance, productio
 * **Crypt API**: Interface for hashing/encryption/decryption of data using system or custom implementations
 
 * **Handy back-office features**: Browse, Filter, Live Search and CVS/PDF Export for any back-office data.
-
-## Application modes
-* **APP**: Used for website and mobile browser applications
-* **API**: Used to expose data to mobile applications or any kind of user client (e.g. desktop apps etc.)
-* **CMS**: Used for Back-office systems and content management
