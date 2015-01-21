@@ -1,5 +1,5 @@
-## Server Software Requirements
-
+### Server Software Requirements
+***
 * **Operating system**
   * *Type*: `*nix`, `Windows`
 * **Web server**
