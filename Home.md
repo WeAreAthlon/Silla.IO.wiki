@@ -2,7 +2,7 @@
 
 ## PHP Application Development Framework. 
 
-The framework comes with a `CMS application` to enable building user defined content management systems.
+The framework comes with a `CMS Application` to enable building user defined content management systems.
 
 * Used to run projects for global brands
 * 3 years in active development by a professional team
