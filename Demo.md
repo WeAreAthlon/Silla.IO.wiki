@@ -4,3 +4,7 @@
     * *Credentials for a demo account*
         * **email:** demo@silla.io
         * **password:** _demo_
+
+#### Screenshots
+
+![CMS Application Screenshot](http://cdn.silla.io/images/silla.io-cms-features.png)
