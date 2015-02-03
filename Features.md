@@ -12,6 +12,13 @@ Template engine rendering adapters support for:
 * `Smarty 3` - used by the CMS application (`default`)
 * `...` - expandable to support other engines like `Mustache`, `Twig`, `Blade`.
 
+### Assets Pipeline
+> Asset manager is provided for organizing assets. The tool is based on [Assetic](https://github.com/kriswallsmith/assetic). There is support for:
+* `CSS`, `SASS`, `LESS`
+* `JavaScript`, `CoffeeScript`
+
+The assets can be `optimised`(_minified_) and `combined`(_all assets in a single file_) by a single configuration setting.
+
 ### Custom URL Routing
 > Out of the box support for SEO friendly and custom Pretty/Clean URL patterns
 > Configurable URL separator and URL patterns:
