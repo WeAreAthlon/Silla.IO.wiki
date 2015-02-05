@@ -19,7 +19,7 @@
   * *Type:* `MySQL` (*depends on on the configured database driver*)
   * *Version:* `5` (*or newer, recommended `5.5+`*)
 * **File system**
-  * *Type:* Standard file system(*all `PHP` file function should work as expected*)
+  * *Type:* Standard file system(*all `PHP` file functions should work as expected*)
   * *Permissions:* `Writable` directories:
     * *`/temp`*
     * *`/public`*
