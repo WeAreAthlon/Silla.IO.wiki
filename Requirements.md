@@ -1,8 +1,8 @@
 ### Server Software Requirements
 ***
-* **Operating system**
+* **Operating System**
   * *Type*: `*nix`, `Windows`
-* **Web server**
+* **Web Server**
   * *Type:* `Apache`, `nginx` or compatible
   * *Modules:* (*below are `Apache` module names. Each of them has equivalent for `nginx`*)
     * `mod_rewrite` - *in order to have custom(pretty) URLs*
@@ -13,16 +13,16 @@
   * *Configuration:*
     * Runtime change enabeled via `ini_set()`
     * *Extensions*
-      * `PDO`, `PDO_mysql`, `mysql`, `SQLite` (*depends on on the configured database driver*)
+      * `PDO`, `PDO_mysql`, `mysql`, `SQLite` (*depends on on the configured database adapter*)
       * `GD` - *in order to work with media*
 * **Database**
-  * *Type:* `MySQL` (*depends on on the configured database driver*)
+  * *Type:* `MySQL` (*depends on on the configured database adapter*)
   * *Version:* `5` (*or newer, recommended `5.5+`*)
-* **File system**
+* **File System**
   * *Type:* Standard file system(*all `PHP` file functions should work as expected*)
   * *Permissions:* `Writable` directories:
     * *`/temp`*
     * *`/public`*
-* **Package managers**
+* **Package Managers**
   * *`Composer`* - PHP package manager
   * *`Bower`* - Front-end Assets package manager
