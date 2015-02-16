@@ -6,10 +6,10 @@ The framework comes with a `CMS Application` to enable building user defined con
 
 * Used to run projects for global brands
 * 3 years in active development by a professional team
+* Covers best practices and system architecture
+* Complete development history available
+* Complete code Documentation and available examples of CMS user documentation
 * Penetration tested
   * The framework has been penetration tested by industry leading experts.
   * Tested against: `DoS`, `CSRF`, Persistent and reflected `XSS`, Exposed download links, `ClickJacking`, Text injection, Order injection, Insecure HTTP methods as well as issues with password management, authentication and e-mail harvesting
   * To live up to standards of multinational blue chip clients and their data security needs 
-* Covers best practices and system architecture
-* Complete development history available
-* Complete code Documentation and available examples of CMS user documentation
