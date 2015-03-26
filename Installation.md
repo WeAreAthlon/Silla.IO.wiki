@@ -43,4 +43,4 @@ $ php -S localhost:8000
 ```
   * Navigate your browser to `localhost:8000`
   * To start the `CMS Application`
-    * Navigate to `localhost:8000/?_path=cms
+    * Navigate to `localhost:8000/?_path=cms`
