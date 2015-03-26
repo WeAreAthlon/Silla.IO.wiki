@@ -9,11 +9,8 @@ Chose one of the listed methods:
 ```Shell
 $ composer create-project WeAreAthlon/silla.io your-project-name --no-dev --prefer-dist
 ```
-* **Advanced installation via _Composer_**
-  * Export latest stable code from the `master` branch from GitHub [here] (https://github.com/WeAreAthlon/silla.io/archive/master.zip).
-  * Extract and place files on your web server document root.
-  * Run `composer install --no-dev` command.
   * Run `bower install` command in `/app` and `/cms` directories.
+In case you prefer using only PHP tools, there is pure `PHP` implementation of `Bower`, you can examine it here http://bowerphp.org. Using it the terminal command would be: `bowerphp install`
 
 ### Configuration
 ***
