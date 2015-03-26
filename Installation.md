@@ -1,10 +1,10 @@
 ### Installing files
 ***
 Chose one of the listed methods:
-* **_Bundle_ Install**
+* **Bundle Install**
   * Download *Silla.IO* release from the [Official Releases](https://github.com/WeAreAthlon/silla.io/releases) page.
   * Extract and place the contents under your web server document root.
-* **Installation via _Composer_**
+* **Installation via Composer**
   * _Silla.IO_ utilizes [Composer](https://getcomposer.org) for managed installation and dependency management. If you haven't already installed _Composer_, start by [installing Composer](https://getcomposer.org/doc/00-intro.md). Having _Composer_ installed you can install `Silla.IO` by running the following command from your terminal: 
 `composer create-project WeAreAthlon/silla.io your-project-name --no-dev --prefer-dist`
   * Run `bower install` command in `/app` and `/cms` directories. 
