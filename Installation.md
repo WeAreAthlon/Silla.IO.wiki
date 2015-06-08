@@ -20,10 +20,10 @@ Edit the configuration files:
 ***
 Import the database schema and user credentials - _use the databased dump for your database engine_:
 * _MySQL_
-  * [vendor/athlon/db/mysql/dump.mysql.sql](https://github.com/WeAreAthlon/silla.io/blob/master/vendor/athlon/db/mysql/dump.mysql.sql)
+  * [resources/db/mysql/dump.mysql.sql](https://github.com/WeAreAthlon/silla.io/blob/master/resources/db/mysql/dump.mysql.sql)
 * _SQLite3_
-  * [vendor/athlon/db/sqlite3/dump.sqlite3.sql](https://github.com/WeAreAthlon/silla.io/blob/master/vendor/athlon/db/sqlite3/dump.sqlite3.sql)
-    * You can use directly the `SQLite3` database file located under [vendor/athlon/db/sqlite3/silla.db3](https://github.com/WeAreAthlon/silla.io/blob/master/vendor/athlon/db/sqlite3/silla.db3)
+  * [resources/db/sqlite3/dump.sqlite3.sql](https://github.com/WeAreAthlon/silla.io/blob/master/resources/db/sqlite3/dump.sqlite3.sql)
+    * You can use directly the `SQLite3` database file located under [resources/db/sqlite3/silla.db3](https://github.com/WeAreAthlon/silla.io/blob/master/resouces/db/sqlite3/silla.db3)
 
 ### Running
 ***
