@@ -3,7 +3,7 @@
 * **Demo of the CMS app:** http://demo.silla.io/cms/
     * *Credentials for a demo account*
         * **email:** demo@silla.io
-        * **password:** _demo_
+        * **password:** _DemoDemo1!_
 
 #### Screenshots
 ***
