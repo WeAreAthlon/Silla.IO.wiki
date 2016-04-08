@@ -7,4 +7,4 @@
 
 #### Screenshots
 ***
-![CMS Application Screenshot](http://cdn.silla.io/images/silla.io-cms-features.png)
+![CMS Application Screenshot](http://cdn.silla.io/images/silla.io-cms-features-2.png)
