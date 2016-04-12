@@ -31,7 +31,7 @@ To run the _Silla.IO_ application on your web server:
   * Navigate to your server - e.g `localhost/your-project-name/`
   * To start the `CMS Application`
     * Navigate to `localhost/your-project-name/cms` - in case you have configured `$ROUTER['rewrite'] = true` and you have `RewriteEngine On`(_requires `mod_rewrite` apache module enabled_)
-    * Navigate to `localhost/your-project-name/?_path=cms` - in other cases.
+    * Navigate to `localhost/your-project-name/?cms` - in other cases.
 
 #### _PHP built-in web server_
   * Start your development server by executing in your terminal
@@ -41,4 +41,4 @@ $ php -S localhost:8000
 ```
   * Navigate your browser to `localhost:8000`
   * To start the `CMS Application`
-    * Navigate to `localhost:8000/?_path=cms`
+    * Navigate to `localhost:8000/?cms`
