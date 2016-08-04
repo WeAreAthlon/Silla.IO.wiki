@@ -3,7 +3,6 @@
 #### Dependency manager
 
 * [Composer](https://getcomposer.org/)
-* [Bower](http://bower.io/)
 
 ***
 
