@@ -36,6 +36,7 @@ The assets can be `optimised`(_minified_) and `combined`(_all assets in a single
 
 ### Base Resource for consolidation of CRUD operations
 > Any created asset within a defined resource like an `Article` for example is inheriting the `CRUD` capabilities of the parent.
+> CMS Support for Resource Ownership - restriction for a user to manage only self-created resources. 
 
 ### Mailer API
 > Multiple adapters supporting different email sending methods (e.g. `Mailer`, `SMTP`, `Mandrill` etc.).
