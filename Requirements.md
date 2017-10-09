@@ -25,5 +25,3 @@
     * *`/public`*
 * **Package Managers**
   * *`Composer`* - PHP package manager
-  * *`Bower`* - Front-end Assets package manager
-    * *`BowerPHP` - can be also used
